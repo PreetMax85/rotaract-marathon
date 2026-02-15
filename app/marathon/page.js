@@ -114,7 +114,7 @@ export default function MarathonPage() {
         initial="initial"
         animate="animate"
         variants={staggerContainer}
-        className="relative min-h-screen bg-[#ffd1dc] pb-2 md:pb-4"
+        className="relative min-h-screen bg-brand-light pb-2 md:pb-4"
       >
         {/* Background Pattern */}
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10"></div>
@@ -145,13 +145,13 @@ export default function MarathonPage() {
                   />
                 </div>
 
-                {/* Marathon 2024 Logo */}
-                <div className="relative w-[200px] h-[200px] md:w-[300px] md:h-[300px]">
+                {/* Marathon 2026 Logo */}
+                <div className="relative w-[240px] h-[240px] md:w-[360px] md:h-[360px]">
                   <Image
-                    src="/marathon.png"
-                    alt="Marathon 2024 Logo"
+                    src="/marathon-2026.jpg"
+                    alt="Marathon 2026 Logo"
                     fill
-                    className="object-contain drop-shadow-2xl"
+                    className="object-contain drop-shadow-2xl mix-blend-multiply"
                     priority
                   />
                 </div>
@@ -160,7 +160,7 @@ export default function MarathonPage() {
               {/* Right Side - Content */}
               <motion.div
                 variants={fadeIn}
-                className="flex flex-col items-center md:items-start text-center text-white"
+                className="flex flex-col items-center md:items-start text-center"
               >
                 {/* Title and Description */}
                 <motion.div
@@ -170,16 +170,16 @@ export default function MarathonPage() {
                   className="space-y-4"
                 >
                   <h1
-                    className={`${oswald.className} text-3xl md:text-4xl lg:text-5xl font-bold bg-clip-text text-transparent bg-[#ff007f] md:mt-4 `}
+                    className={`${oswald.className} text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 md:mt-4`}
                   >
-                    RunForCure Marathon
+                    RunForCure Marathon 2.0
                   </h1>
-                  <p className="text-lg md:text-xl lg:text-2xl text-[#76004a] max-w-xl italic text-center">
+                  <p className="text-lg md:text-xl lg:text-2xl text-brand-main max-w-xl italic text-center">
                     Defying odds, with every step!
                   </p>
-                  <p className="text-sm md:text-base lg:text-lg text-[#76004a]">
+                  <p className="text-sm md:text-base lg:text-lg text-slate-700">
                     Get ready to lace up your running shoes and be part of the
-                    excitement at the RunForCure Marathon 2025 – a 10 km
+                    excitement at the RunForCure Marathon 2026 – a 10 km
                     marathon dedicated to raising awareness and support for the
                     fight against breast cancer. Whether you're an experienced
                     runner or a fitness enthusiast, this is your chance to
@@ -189,8 +189,8 @@ export default function MarathonPage() {
                     unforgettable experience, every step you take brings us
                     closer to making a difference.
                   </p>
-                  <div className="border-t border-[#000] pt-4 mt-6">
-                    <p className="text-sm md:text-base lg:text-lg text-[#76004a] max-w-xl font-semibold">
+                  <div className="border-t border-slate-300 pt-4 mt-6">
+                    <p className="text-sm md:text-base lg:text-lg text-slate-600 max-w-xl font-semibold">
                       Don't miss out - register now and take the first step
                       toward your fitness journey.
                     </p>
@@ -205,7 +205,7 @@ export default function MarathonPage() {
                   className="flex flex-col items-center w-full my-4 gap-2"
                 >
                   <Button
-                    className="border-2 border-[#ffb6c1] bg-gradient-to-r from-[#ff7388] to-[#e75480] hover:from-[#e75480] hover:to-[#cb4256] text-white text-lg md:text-xl px-8 md:px-12 py-4 md:py-5 rounded-xl shadow-lg hover:shadow-xl transition-all w-full md:w-[80%]"
+                    className="border-2 border-brand-accent bg-brand-accent hover:bg-brand-accent/90 text-slate-800 text-lg md:text-xl px-8 md:px-12 py-4 md:py-5 rounded-xl shadow-lg hover:shadow-xl transition-all w-full md:w-[80%] font-semibold"
                     onClick={scrollToSection}
                   >
                     Register Now
@@ -232,7 +232,7 @@ export default function MarathonPage() {
         <div className="container mx-auto px-4 relative z-10">
           <motion.h2
             variants={fadeIn}
-            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-[#E75480] mb-8 md:mb-12`}
+            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-brand-main mb-8 md:mb-12`}
           >
             Event Details
           </motion.h2>
@@ -241,24 +241,24 @@ export default function MarathonPage() {
             variants={fadeIn}
             className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 max-w-5xl mx-auto mb-8 md:mb-12"
           >
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <div className="flex items-center gap-4">
-                <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                  <Calendar className="w-6 h-6 text-[#e75480]" />
+                <div className="p-3 bg-brand-light rounded-xl">
+                  <Calendar className="w-6 h-6 text-brand-main" />
                 </div>
                 <div>
                   <h3 className={`${oswald.className} text-xl font-semibold`}>
                     Date
                   </h3>
-                  <p className="text-gray-600">March 23, 2025</p>
+                  <p className="text-gray-600">22nd March, 2026</p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <div className="flex items-center gap-4">
-                <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                  <Clock className="w-6 h-6 text-[#e75480]" />
+                <div className="p-3 bg-brand-light rounded-xl">
+                  <Clock className="w-6 h-6 text-brand-main" />
                 </div>
                 <div>
                   <h3 className={`${oswald.className} text-xl font-semibold`}>
@@ -269,15 +269,15 @@ export default function MarathonPage() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <a
                 href="https://maps.app.goo.gl/mbRvYG2zicVjm9KLA"
                 target="_blank"
                 className="block"
               >
                 <div className="flex items-center gap-4">
-                  <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                    <MapPin className="w-6 h-6 text-[#e75480]" />
+                  <div className="p-3 bg-brand-light rounded-xl">
+                    <MapPin className="w-6 h-6 text-brand-main" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
@@ -286,7 +286,7 @@ export default function MarathonPage() {
                       >
                         Location
                       </h3>
-                      <SquareArrowOutUpRight className="w-4 h-4 text-[#e75480]" />
+                      <SquareArrowOutUpRight className="w-4 h-4 text-brand-main" />
                     </div>
                     <p className="text-gray-600">
                       D. Y. Patil Educational Complex, Akurdi
@@ -301,10 +301,10 @@ export default function MarathonPage() {
             variants={fadeIn}
             className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 max-w-5xl mx-auto"
           >
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <div className="flex items-center gap-4">
-                <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                  <Logs className="w-6 h-6 text-[#e75480]" />
+                <div className="p-3 bg-brand-light rounded-xl">
+                  <Logs className="w-6 h-6 text-brand-main" />
                 </div>
                 <div>
                   <h3 className={`${oswald.className} text-xl font-semibold`}>
@@ -315,10 +315,10 @@ export default function MarathonPage() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <div className="flex items-center gap-4">
-                <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                  <Waypoints className="w-6 h-6 text-[#e75480]" />
+                <div className="p-3 bg-brand-light rounded-xl">
+                  <Waypoints className="w-6 h-6 text-brand-main" />
                 </div>
                 <div>
                   <h3 className={`${oswald.className} text-xl font-semibold`}>
@@ -329,10 +329,10 @@ export default function MarathonPage() {
               </div>
             </div>
 
-            <div className="bg-white rounded-2xl p-6 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1]">
+            <div className="bg-white rounded-2xl p-6 shadow-brand hover:shadow-xl transition-all border border-brand-main">
               <div className="flex items-center gap-4">
-                <div className="p-3 bg-[#ffb6c1] rounded-xl">
-                  <Medal className="w-6 h-6 text-[#e75480]" />
+                <div className="p-3 bg-brand-light rounded-xl">
+                  <Medal className="w-6 h-6 text-brand-main" />
                 </div>
                 <div>
                   <h3 className={`${oswald.className} text-xl font-semibold`}>
@@ -362,7 +362,7 @@ export default function MarathonPage() {
             className="text-center max-w-2xl mx-auto mb-12"
           >
             <h2
-              className={`${oswald.className} text-3xl md:text-5xl font-bold text-[#E75480] mb-4`}
+              className={`${oswald.className} text-3xl md:text-5xl font-bold text-brand-main mb-4`}
             >
               Perks and Prizes
             </h2>
@@ -379,11 +379,11 @@ export default function MarathonPage() {
             {/* T-Shirt and Bib Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <Shirt className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <Shirt className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   T-Shirt & RFID-Enabled Bib
@@ -399,11 +399,11 @@ export default function MarathonPage() {
             {/* Medals Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <Trophy className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <Trophy className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   Medals
@@ -421,11 +421,11 @@ export default function MarathonPage() {
             {/* Certificate Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <ScrollText className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <ScrollText className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   Certificate
@@ -441,11 +441,11 @@ export default function MarathonPage() {
             {/* Breakfast Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <Coffee className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <Coffee className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   Breakfast
@@ -460,11 +460,11 @@ export default function MarathonPage() {
             {/* Hydration Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <GlassWater className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <GlassWater className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   Hydration
@@ -480,11 +480,11 @@ export default function MarathonPage() {
             {/* Prize Money Card */}
             <motion.div
               variants={fadeIn}
-              className="bg-white rounded-2xl p-4 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all border border-[#ffb6c1] flex flex-col w-full"
+              className="bg-white rounded-2xl p-4 shadow-brand hover:shadow-xl transition-all border border-brand-main flex flex-col w-full"
             >
               <div className="flex items-center gap-4 mb-4">
-                <div className="bg-[#ffb6c1] rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
-                  <Banknote className="w-6 h-6 text-[#e75480]" />
+                <div className="bg-brand-light rounded-xl p-4 inline-flex items-center justify-center w-12 h-12">
+                  <Banknote className="w-6 h-6 text-brand-main" />
                 </div>
                 <h3 className={`${oswald.className} text-xl font-semibold`}>
                   Prize Money *
@@ -512,7 +512,7 @@ export default function MarathonPage() {
         <div className="container mx-auto px-4 relative z-10">
           <motion.h2
             variants={fadeIn}
-            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-[#E75480] mb-12`}
+            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-brand-main mb-12`}
           >
             Route Maps
           </motion.h2>
@@ -522,23 +522,23 @@ export default function MarathonPage() {
             className="grid grid-cols-1 md:grid-cols-3 gap-3"
           >
             {[
-              { title: "3K Route", file: "../3KM.gpx" },
-              { title: "5K Route", file: "../5KM.gpx" },
-              { title: "10K Route", file: "../10KM.gpx" },
-            ].map((route, index) => (
+              { title: "3K Route", file: "/3KM.gpx" },
+              { title: "5K Route", file: "/5KM.gpx" },
+              { title: "10K Route", file: "/10KM.gpx" },
+            ].map((route) => (
               <motion.div
-                key={index}
+                key={route.file}
                 variants={fadeIn}
-                className="bg-white rounded-2xl p-3 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all"
+                className="bg-white rounded-2xl p-3 shadow-brand hover:shadow-xl transition-all"
               >
                 <h3
-                  className={`${oswald.className} text-xl md:text-2xl font-semibold text-center text-[#ff7388] flex items-center justify-center gap-2 mb-4`}
+                  className={`${oswald.className} text-xl md:text-2xl font-semibold text-center text-brand-main flex items-center justify-center gap-2 mb-4`}
                 >
                   <MapPin className="w-5 md:w-6 h-5 md:h-6" />
                   {route.title}
                 </h3>
-                <div className="h-[250px] md:h-[400px] w-full rounded-xl overflow-hidden border-2 border-[#ffb6c1]">
-                  <MarathonMap gpxFile={route.file} />
+                <div className="h-[250px] md:h-[400px] w-full rounded-xl overflow-hidden border-2 border-brand-main">
+                  <MarathonMap key={route.file} gpxFile={route.file} />
                 </div>
               </motion.div>
             ))}
@@ -546,10 +546,10 @@ export default function MarathonPage() {
         </div>
       </motion.section>
 
-      {/* <div ref={sectionRef} className="w-full px-5 sm:px-24 md:px-4">
-        <div className="max-w-3xl mx-auto mb-4 md:mb-6 text-center">
-          <div className="bg-white/70 backdrop-blur-sm rounded-xl p-2 shadow-lg shadow-[#ffb6c1] border border-[#ffb6c1]">
-            <p className="text-[#76004a] text-sm md:text-xl lg:text-lg font-semibold">
+      {<div ref={sectionRef} className="w-full px-5 sm:px-24 md:px-4">
+        {/* <div className="max-w-3xl mx-auto mb-4 md:mb-6 text-center">
+          <div className="bg-white/70 backdrop-blur-sm rounded-xl p-2 shadow-brand border border-brand-main">
+            <p className="text-slate-800 text-sm md:text-xl lg:text-lg font-semibold">
               🎉 Mega Group Discount!🎉
             </p>
             <p className="text-gray-600 text-sm md:text-xl lg:text-lg">
@@ -563,21 +563,21 @@ export default function MarathonPage() {
                   .getElementById("contact")
                   .scrollIntoView({ behavior: "smooth" });
               }}
-              className="inline-flex items-center gap-2 bg-[#ffd1dc] hover:bg-[#ffb6c1] text-[#e75480] hover:text-[#ff007f] font-medium transition-colors text-sm md:text-xl lg:text-lg px-4 py-2 rounded-lg"
+              className="inline-flex items-center gap-2 bg-brand-light hover:bg-brand-main text-brand-main hover:text-slate-800 font-medium transition-colors text-sm md:text-xl lg:text-lg px-4 py-2 rounded-lg"
             >
               <Phone className="w-5 h-5" />
               Contact us
             </Button>
           </div>
-        </div>
-        <iframe
+        </div> */}
+        {/* <iframe
           src="https://konfhub.com/widget/runforcure?desc=true&secondaryBg=ffd1dc&ticketBg=ffd1dc&borderCl=ffd1dc&bg=ffffff&fontColor=76004a&ticketCl=76004a&btnColor=76004a&fontFamily=Prompt&borderRadius=10"
           id="konfhub-widget"
           title="Register for Run For Cure"
           width="100%"
           height="600"
-        ></iframe>
-      </div> */}
+        ></iframe> */}
+      </div>}
 
       <motion.section
         ref={sectionRef}
@@ -591,17 +591,17 @@ export default function MarathonPage() {
         <div className="container mx-auto px-4 relative z-10">
           <motion.h2
             variants={fadeIn}
-            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-[#E75480] mb-12`}
+            className={`${oswald.className} text-3xl md:text-5xl font-bold text-center text-brand-main mb-12`}
           >
             Registration
           </motion.h2>
 
-          <motion.div
+          {/* <motion.div
             variants={staggerContainer}
             className="max-w-3xl mx-auto mb-4 md:mb-6 text-center"
           >
-            <div className="bg-white/70 backdrop-blur-sm rounded-xl p-4 shadow-lg shadow-[#ffb6c1] border border-[#ffb6c1]">
-              <p className="text-[#76004a] text-sm md:text-xl lg:text-lg font-semibold">
+            <div className="bg-white/70 backdrop-blur-sm rounded-xl p-4 shadow-brand border border-brand-main">
+              <p className="text-slate-800 text-sm md:text-xl lg:text-lg font-semibold">
                 Wow, that was fast! 💨
               </p>
               <p className="text-gray-600 text-sm md:text-xl lg:text-lg">
@@ -611,17 +611,17 @@ export default function MarathonPage() {
                 Now get ready for an epic race! 🏃‍♀️🏃‍♂️
               </p>
             </div>
-          </motion.div>
+          </motion.div> */}
 
-          {/* <motion.iframe
+          {<motion.iframe
             variants={fadeIn}
-            src="https://konfhub.com/widget/runforcure?desc=true&secondaryBg=ffd1dc&ticketBg=ffd1dc&borderCl=ffd1dc&bg=ffffff&fontColor=76004a&ticketCl=76004a&btnColor=76004a&fontFamily=Prompt&borderRadius=10"
+            src="https://konfhub.com/widget/runforcure?desc=true&secondaryBg=8ecdf4&ticketBg=cfe8f3&borderCl=8ecdf4&bg=ffffff&fontColor=000000&ticketCl=8ecdf4&btnColor=75d190&fontFamily=Prompt&borderRadius=10"
             id="konfhub-widget"
             title="Register for Run For Cure"
             width="100%"
             height="400"
             className="mt-6"
-          ></motion.iframe> */}
+          ></motion.iframe>}
         </div>
       </motion.section>
 
@@ -642,7 +642,7 @@ export default function MarathonPage() {
           >
             <motion.h2
               variants={scaleIn}
-              className={`${oswald.className} text-3xl md:text-5xl font-bold text-[#e75480] bg-white/50 backdrop-blur-sm px-8 md:px-12 py-4 md:py-6 rounded-2xl shadow-sm text-center`}
+              className={`${oswald.className} text-3xl md:text-5xl font-bold text-brand-main bg-white/50 backdrop-blur-sm px-8 md:px-12 py-4 md:py-6 rounded-2xl shadow-sm text-center`}
             >
               Event Partners
             </motion.h2>
@@ -658,7 +658,7 @@ export default function MarathonPage() {
                       ease: "easeOut",
                     },
                   }}
-                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                 >
                   <Image
                     src="/logo_rotract.JPG"
@@ -669,7 +669,7 @@ export default function MarathonPage() {
                   />
                 </motion.div>
                 <p
-                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-[#ff7388]`}
+                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-brand-main`}
                 >
                   Rotaract DYPCOE
                 </p>
@@ -691,11 +691,11 @@ export default function MarathonPage() {
                       ease: "easeOut",
                     },
                   }}
-                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                 >
                   <div className="px-16 md:px-20 h-full w-full relative">
                     <Image
-                      src="/pradhikaran.png"
+                      src="/new-pradhikaran.jpg"
                       alt="Rotaract Pradhikaran Logo"
                       fill
                       className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
@@ -704,7 +704,7 @@ export default function MarathonPage() {
                   </div>
                 </motion.div>
                 <p
-                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-[#ff7388]`}
+                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-brand-main`}
                 >
                   Rotary Pradhikaran
                 </p>
@@ -728,11 +728,11 @@ export default function MarathonPage() {
                       ease: "easeOut",
                     },
                   }}
-                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                 >
                   <div className="px-16 md:px-20 h-full w-full relative">
                     <Image
-                      src="/alumni.png"
+                      src="/DYP.jpg"
                       alt="Alumini association of DYPCOE"
                       fill
                       className="object-contain p-2 scale-85 group-hover:scale-[1] transition-transform duration-300"
@@ -741,17 +741,15 @@ export default function MarathonPage() {
                   </div>
                 </motion.div>
                 <p
-                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-[#ff7388]`}
+                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-brand-main`}
                 >
-                  Alumni association of DYPCOE
+                  DYPCOE
                 </p>
                 <p className="text-gray-600 flex-grow">
-                  The Alumni Association of D.Y. Patil College of Engineering
-                  fosters student development through sessions, project
-                  mentoring, and industry insights. Alumni support the college
-                  by evaluating projects and offering sponsorships. Their
-                  involvement enriches students' growth and connects them to
-                  opportunities.
+                  D.Y. Patil College of Engineering, was established in 1984 in Pimpri and later shifted to Akurdi
+                  complex in 2001. This Institute is approved by AICTE, New Delhi and is affiliated to the Savitribai Phule Pune University.
+                  D. Y. Patil College of Engineering has been granted Autonomous status from the Academic Year
+                  2024-25
                 </p>
               </div>
               {/* Card 4 */}
@@ -765,7 +763,7 @@ export default function MarathonPage() {
                       ease: "easeOut",
                     },
                   }}
-                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                  className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                 >
                   <div className="px-16 md:px-20 h-full w-full relative">
                     <Image
@@ -778,7 +776,7 @@ export default function MarathonPage() {
                   </div>
                 </motion.div>
                 <p
-                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-[#ff7388]`}
+                  className={`${oswald.className} text-lg md:text-xl font-semibold text-center mt-4 text-brand-main`}
                 >
                   SATEJ Sports Club
                 </p>
@@ -813,7 +811,7 @@ export default function MarathonPage() {
           >
             <motion.h2
               variants={scaleIn}
-              className={`${oswald.className} text-3xl md:text-5xl font-bold text-[#e75480] bg-white/50 backdrop-blur-sm px-8 md:px-12 py-4 md:py-6 rounded-2xl shadow-sm text-center`}
+              className={`${oswald.className} text-3xl md:text-5xl font-bold text-brand-main bg-white/50 backdrop-blur-sm px-8 md:px-12 py-4 md:py-6 rounded-2xl shadow-sm text-center`}
             >
               Our Sponsors
             </motion.h2>
@@ -830,7 +828,7 @@ export default function MarathonPage() {
                         ease: "easeOut",
                       },
                     }}
-                    className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                    className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                   >
                     <a href="https://millenniumdv.com/" target="_blank" rel="noopener noreferrer">
                       <Image
@@ -856,7 +854,7 @@ export default function MarathonPage() {
                         ease: "easeOut",
                       },
                     }}
-                    className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-lg shadow-[#ffb6c1] hover:shadow-xl hover:shadow-[#ffb6c1] transition-all transform hover:-translate-y-2 duration-300"
+                    className="relative aspect-[2/1] bg-white/70 backdrop-blur-sm rounded-2xl p-2 shadow-brand hover:shadow-xl transition-all transform hover:-translate-y-2 duration-300"
                   >
                     <Image
                       src="/unique.png"
@@ -961,7 +959,7 @@ export default function MarathonPage() {
         whileInView="animate"
         viewport={{ once: true }}
         variants={staggerContainer}
-        className="bg-[linear-gradient(180deg,_#ffd1dc_25%,_white)] relative overflow-hidden"
+        className="bg-[linear-gradient(180deg,_#aedbf7_25%,_white)] relative overflow-hidden"
       >
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5"></div>
 
@@ -978,7 +976,7 @@ export default function MarathonPage() {
               <p className="text-gray-600 text-sm md:text-base px-1">
                 Mrs. Trupti Wagh
               </p>
-              <p className="text-[#ff7388] font-medium text-sm md:text-base">
+              <p className="text-brand-main font-medium text-sm md:text-base">
                 +91 9763194466
               </p>
             </motion.div>
@@ -992,7 +990,7 @@ export default function MarathonPage() {
               <p className="text-gray-600 text-sm md:text-base px-1">
                 Mr. Abaji Mane
               </p>
-              <p className="text-[#ff7388] font-medium text-sm md:text-base">
+              <p className="text-brand-main font-medium text-sm md:text-base">
                 +91 9767063728
               </p>
             </motion.div>
@@ -1009,27 +1007,10 @@ export default function MarathonPage() {
                 Event Organizer
               </h3>
               <p className="text-gray-600 text-sm md:text-base px-1">
-                Rtr. Dnyaneshwri Korhale
+                Rtr. Anubha Agarwal
               </p>
-              <p className="text-[#ff7388] font-medium text-sm md:text-base">
-                +91 7387958396
-              </p>
-            </motion.div>
-
-            <motion.div
-              variants={fadeIn}
-              className="text-center col-span-2 md:col-span-1"
-            >
-              <h3
-                className={`${oswald.className} text-base md:text-lg font-semibold mb-1`}
-              >
-                Event Organizer
-              </h3>
-              <p className="text-gray-600 text-sm md:text-base px-1">
-                Rtr. Vaibhav Patil
-              </p>
-              <p className="text-[#ff7388] font-medium text-sm md:text-base">
-                +91 9373477561
+              <p className="text-brand-main font-medium text-sm md:text-base">
+                +91 6350172590
               </p>
             </motion.div>
 
@@ -1043,10 +1024,27 @@ export default function MarathonPage() {
                 Event Organizer
               </h3>
               <p className="text-gray-600 text-sm md:text-base px-1">
-                Rtr. Prathamesh Pawar
+                Rtr. Sarthak Ambhore
               </p>
-              <p className="text-[#ff7388] font-medium text-sm md:text-base">
-                +91 7620567935
+              <p className="text-brand-main font-medium text-sm md:text-base">
+                +91 8767130848
+              </p>
+            </motion.div>
+
+            <motion.div
+              variants={fadeIn}
+              className="text-center col-span-2 md:col-span-1"
+            >
+              <h3
+                className={`${oswald.className} text-base md:text-lg font-semibold mb-1`}
+              >
+                Event Organizer
+              </h3>
+              <p className="text-gray-600 text-sm md:text-base px-1">
+                Rtr. Tejas Patil
+              </p>
+              <p className="text-brand-main font-medium text-sm md:text-base">
+                +91 8600328588
               </p>
             </motion.div>
           </div>
@@ -1059,15 +1057,15 @@ export default function MarathonPage() {
             <Link
               href="https://drive.google.com/file/d/1vh15eWbTZai7JlK8TgEfrarDwvimJyxF/view"
               target="_blank"
-              className="text-[#ff007f] hover:text-[#e75480] underline underline-offset-2 text-sm md:text-base font-medium transition-colors"
+              className="text-brand-main hover:text-brand-main/80 underline underline-offset-2 text-sm md:text-base font-medium transition-colors"
             >
               Terms & Conditions
             </Link>
             <span className="text-gray-400">|</span>
             <Link
-              href="https://drive.google.com/file/d/13QNnPZnAkH6_UwRnLdqii8YhH2O1ajqQ/view"
+              href="https://drive.google.com/file/d/1loCOg5Ak8MW2RGzyucE8jNv_VZxmdcyu/view?usp=drive_link"
               target="_blank"
-              className="text-[#ff007f] hover:text-[#e75480] underline underline-offset-2 text-sm md:text-base font-medium transition-colors"
+              className="text-brand-main hover:text-brand-main/80 underline underline-offset-2 text-sm md:text-base font-medium transition-colors"
             >
               Sponsorship Brochure
             </Link>
@@ -1096,7 +1094,7 @@ export default function MarathonPage() {
               href="mailto:rotract_club@dypcoeakurdi.ac.in"
               className="bg-white p-3 rounded-full shadow-md hover:shadow-lg transition-all hover:-translate-y-1"
             >
-              <Mail className="w-6 h-6 text-[#ff7388]" />
+              <Mail className="w-6 h-6 text-brand-main" />
             </Link>
           </motion.div>
 

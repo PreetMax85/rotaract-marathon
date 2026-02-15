@@ -108,7 +108,7 @@ export default function Navbar({ currentRoute }) {
               <div className="relative">
                 <Image
 
-                  src={currentRoute === '/marathon' ? "/marathon.png" : "/logo_rotract.JPG"}
+                  src={currentRoute === '/marathon' ? "/marathon-2026.jpg" : "/logo_rotract.JPG"}
                   alt={currentRoute === '/marathon' ? "Runspire Marathon Logo" : "Rotaract Logo"}
                   width={currentRoute === '/marathon' ? 45 : 40}
                   height={currentRoute === '/marathon' ? 45 : 40}
@@ -116,8 +116,8 @@ export default function Navbar({ currentRoute }) {
                   className={`rounded-full object-cover shadow-md md:w-[${currentRoute === '/marathon' ? '60px' : '50px'}] md:h-[${currentRoute === '/marathon' ? '60px' : '50px'}]`}
                 />
               </div>
-              <span className={`${oswald.className} text-xl md:text-2xl font-bold ${currentRoute === '/marathon' ? 'text-[#e75480]' : 'text-amber-600'}`}>
-                {currentRoute === '/marathon' ? 'RunForCure' : 'Rotaract DYPCOE'}
+              <span className={`${oswald.className} text-xl md:text-2xl font-bold ${currentRoute === '/marathon' ? 'text-brand-main' : 'text-amber-600'}`}>
+                {currentRoute === '/marathon' ? 'RunForCure 2.0' : 'Rotaract DYPCOE'}
               </span>
             </Link>
             <div className="hidden lg:flex gap-8 items-center">
@@ -126,14 +126,14 @@ export default function Navbar({ currentRoute }) {
                   key={item.href}
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
-                  className={`flex items-center gap-2 transition-colors ${currentRoute === '/marathon' ? 'text-gray-600 hover:text-[#e75480]' : 'text-gray-600 hover:text-amber-600'}`}
+                  className={`flex items-center gap-2 transition-colors ${currentRoute === '/marathon' ? 'text-gray-600 hover:text-brand-main' : 'text-gray-600 hover:text-amber-600'}`}
                 >
                   {item.icon}
                   <span className="font-medium">{item.label}</span>
                 </a>
               ))}
               <Button
-                className={`${currentRoute === '/marathon' ? 'bg-[#e75480] hover:bg-[#c23a62]' : 'bg-amber-500 hover:bg-amber-600'} text-white gap-2 ml-4 shadow-md hover:shadow-lg transition-all`}
+                className={`${currentRoute === '/marathon' ? 'bg-brand-main hover:bg-brand-main/80' : 'bg-amber-500 hover:bg-amber-600'} text-white gap-2 ml-4 shadow-md hover:shadow-lg transition-all`}
                 onClick={handleRegisterClick}
               >
                 Register Now for Marathon
@@ -141,14 +141,14 @@ export default function Navbar({ currentRoute }) {
             </div>
             <div className="flex items-center gap-4 lg:hidden">
               <Button
-                className={`${currentRoute === '/marathon' ? 'bg-[#e75480] hover:bg-[#c23a62]' : 'bg-amber-500 hover:bg-amber-600'}text-white text-sm px-3 py-1 shadow-md hover:shadow-lg transition-all whitespace-nowrap ml-4`}
+                className={`${currentRoute === '/marathon' ? 'bg-brand-main hover:bg-brand-main/80' : 'bg-amber-500 hover:bg-amber-600'} text-white text-sm px-3 py-1 shadow-md hover:shadow-lg transition-all whitespace-nowrap ml-4`}
                 onClick={handleRegisterClick}
               >
                 Register for Marathon
               </Button>
               {/* Mobile Menu Button */}
               <motion.button
-                className={`${currentRoute === '/marathon' ? 'text-gray-600 hover:text-[#e75480]' : 'text-gray-600 hover:text-amber-600'} p-2 transition-colors relative z-50`}
+                className={`${currentRoute === '/marathon' ? 'text-gray-600 hover:text-brand-main' : 'text-gray-600 hover:text-amber-600'} p-2 transition-colors relative z-50`}
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 aria-label="Toggle menu"
                 whileHover={{ scale: 1.1 }}
@@ -270,8 +270,8 @@ export default function Navbar({ currentRoute }) {
                         className={`${currentRoute === '/marathon' ? 'object-contain' : 'rounded-full object-cover'} shadow-sm`}
                       />
                     </div>
-                    <span className={`${oswald.className} ${currentRoute === '/marathon' ? 'text-[#ff007f]' : 'text-amber-600'} text-xl font-bold`}>
-                      {currentRoute === '/marathon' ? 'RunForCure' : 'Rotaract DYPCOE'}
+                    <span className={`${oswald.className} ${currentRoute === '/marathon' ? 'text-brand-main' : 'text-amber-600'} text-xl font-bold`}>
+                      {currentRoute === '/marathon' ? 'RunForCure 2.0' : 'Rotaract DYPCOE'}
                     </span>
                   </div>
                 </motion.div>
@@ -281,7 +281,7 @@ export default function Navbar({ currentRoute }) {
                       key={item.href}
                       href={item.href}
                       onClick={(e) => handleNavClick(e, item.href)}
-                      className={`flex items-center gap-3 p-3 rounded-lg transition-all ${currentRoute === '/marathon' ? 'text-gray-600 hover:text-[#e75480]' : 'text-gray-600 hover:text-amber-600'}`}
+                      className={`flex items-center gap-3 p-3 rounded-lg transition-all ${currentRoute === '/marathon' ? 'text-gray-600 hover:text-brand-main' : 'text-gray-600 hover:text-amber-600'}`}
                       variants={{
                         open: {
                           opacity: 1,

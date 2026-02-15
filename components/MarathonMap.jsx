@@ -36,6 +36,7 @@ export default function MarathonMap({ gpxFile, zoom }) {
   const [L, setL] = useState(null);
   const [icons, setIcons] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
+  const [mapReady, setMapReady] = useState(false);
 
   useEffect(() => {
     setIsMobile(window.innerWidth < 768);
@@ -104,13 +105,13 @@ export default function MarathonMap({ gpxFile, zoom }) {
           setKmMarkers(markers);
 
           if (points.length > 0) {
-            if (gpxFile === "../10KM.gpx") {
+            if (gpxFile === "/10KM.gpx" || gpxFile.endsWith("10KM.gpx")) {
               setCenter([18.654543, 73.747570]);
               setMapZoom(isMobile ? 13 : 14);
-            } else if (gpxFile === "../5KM.gpx") {
+            } else if (gpxFile === "/5KM.gpx" || gpxFile.endsWith("5KM.gpx")) {
               setCenter([18.654368, 73.759124]);
               setMapZoom(isMobile ? 14 : 15);
-            } else if (gpxFile === "../3KM.gpx") {
+            } else if (gpxFile === "/3KM.gpx" || gpxFile.endsWith("3KM.gpx")) {
               setCenter([18.648198, 73.757481]);
               setMapZoom(15);
             }
@@ -124,7 +125,22 @@ export default function MarathonMap({ gpxFile, zoom }) {
     fetchGPX();
   }, [isClient, L, gpxFile, isMobile, zoom]);
 
+  // Defer MapContainer mount to next frame so the DOM container is ready (avoids appendChild / container reused errors)
+  useEffect(() => {
+    if (!isClient || !L || !icons) return;
+    const id = requestAnimationFrame(() => setMapReady(true));
+    return () => cancelAnimationFrame(id);
+  }, [isClient, L, icons]);
+
   if (!isClient || !L || !icons) {
+    return (
+      <div className="h-full w-full bg-gray-100 rounded-lg animate-pulse flex items-center justify-center">
+        <p className="text-gray-500">Loading map...</p>
+      </div>
+    );
+  }
+
+  if (!mapReady) {
     return (
       <div className="h-full w-full bg-gray-100 rounded-lg animate-pulse flex items-center justify-center">
         <p className="text-gray-500">Loading map...</p>
@@ -134,12 +150,13 @@ export default function MarathonMap({ gpxFile, zoom }) {
 
   return (
     <MapContainer
+      key={gpxFile}
       center={center}
       zoom={mapZoom}
       style={{ height: '100%', width: '100%' }}
       scrollWheelZoom={true}
       zoomControl={!isMobile}
-      gestureHandling={true} // Enables two-finger zoom
+      gestureHandling={true}
     >
       <TileLayer
         attribution='&copy; <a href="https://maps.google.com">Google Maps</a>'
