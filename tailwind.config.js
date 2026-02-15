@@ -18,6 +18,11 @@ module.exports = {
     },
     extend: {
       colors: {
+        brand: {
+          main: "#8ECDF4",
+          light: "#CFE8F3",
+          accent: "#aee4be",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -80,6 +85,9 @@ module.exports = {
         "accordion-up": "accordion-up 0.2s ease-out",
         "fadeIn": "fadeIn 0.5s ease-out",
         "slideUp": "slideUp 0.5s ease-out 0.2s",
+      },
+      boxShadow: {
+        brand: "0 10px 40px -10px rgba(142, 205, 244, 0.4)",
       },
     },
   },
